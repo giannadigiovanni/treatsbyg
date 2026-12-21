@@ -56,34 +56,41 @@ export function Footer() {
     } catch { setMsg("Something went wrong. Try again?"); }
   }
   return (
-    <footer className="border-t border-sand mt-16">
-      <div className="max-w-6xl mx-auto px-4 py-10 grid gap-8 md:grid-cols-3">
-        <div>
-          <p className="serif text-2xl lowercase">treats by g</p>
-          <p className="text-sm mt-2">Small-batch cookies made in NYC.<br />{STORE.tagline}.</p>
-          <p className="text-sm mt-3">
-            <a className="underline" href="https://instagram.com/gettreatsbyg" target="_blank" rel="noreferrer">Instagram</a>
-            {" · "}
-            <a className="underline" href="https://tiktok.com/@gettreatsbyg" target="_blank" rel="noreferrer">TikTok</a>
-            {" · @gettreatsbyg"}
-          </p>
-        </div>
-        <div className="text-sm flex flex-col gap-2">
-          <Link to="/shop">Treats</Link><Link to="/cakes">Cakes</Link>
-          <Link to="/about">About</Link><Link to="/faq">FAQ</Link><Link to="/contact">Contact</Link>
-          <a href={`mailto:${STORE.email}`}>{STORE.email}</a>
-        </div>
-        <div>
-          <p className="serif text-xl">Join G's Crew!</p>
-          <p className="text-sm mt-1">Receive updates and offers… plus enjoy 10% off your first order.</p>
-          <form onSubmit={subscribe} className="flex gap-2 mt-3">
-            <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email address" aria-label="Email address" />
-            <button className="bg-dusty text-white px-4 rounded-lg hover:bg-dusty-dark shrink-0">Subscribe</button>
+    <footer className="bg-ink text-cream mt-16">
+      <div className="max-w-7xl mx-auto px-4 py-12 grid gap-10 md:grid-cols-2 items-start">
+        <div className="bg-cream text-ink rounded-lg p-6 max-w-md">
+          <p className="serif text-2xl">Join G&rsquo;s Crew!</p>
+          <p className="serif mt-3">Receive updates and offers delivered straight to your inbox! Plus, enjoy 10% off on your first order!</p>
+          <form onSubmit={subscribe} className="mt-4 space-y-3">
+            <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
+              placeholder="Enter your email address" aria-label="Email address"
+              className="w-full bg-white border border-dusty/60 rounded px-4 py-3 serif placeholder:text-ink/40 focus:outline-none focus:border-dusty-dark" />
+            <button className="w-full bg-dusty text-white py-3 rounded uppercase tracking-widest text-sm hover:bg-dusty-dark">Subscribe</button>
           </form>
-          {msg && <p className="text-sm mt-2">{msg}</p>}
+          {msg && <p className="serif text-sm mt-3">{msg}</p>}
+        </div>
+        <div className="flex flex-col items-center md:items-end gap-6 text-center md:text-right">
+          <img src="/images/logo.png" alt="treats by g" className="h-24 w-24 object-contain brightness-0 invert opacity-80" />
+          <nav className="flex gap-6 serif">
+            <Link to="/shop" className="hover:text-dusty">Treats</Link>
+            <Link to="/cakes" className="hover:text-dusty">Cakes</Link>
+            <Link to="/about" className="hover:text-dusty">About</Link>
+            <Link to="/contact" className="hover:text-dusty">Contact</Link>
+            <Link to="/faq" className="hover:text-dusty">FAQ</Link>
+          </nav>
+          <div className="flex gap-3">
+            <a href="https://instagram.com/gettreatsbyg" target="_blank" rel="noreferrer" aria-label="Instagram"
+              className="bg-cream text-ink rounded-full h-10 w-10 flex items-center justify-center hover:bg-dusty hover:text-white">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg>
+            </a>
+            <a href="https://tiktok.com/@gettreatsbyg" target="_blank" rel="noreferrer" aria-label="TikTok"
+              className="bg-cream text-ink rounded-full h-10 w-10 flex items-center justify-center hover:bg-dusty hover:text-white">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.3a4.8 4.8 0 0 1-3.5-4.6h-3.4v13.1a2.9 2.9 0 1 1-2-2.7V8.6a6.3 6.3 0 1 0 5.4 6.2V8.1a8 8 0 0 0 4.6 1.4V6.1c-.4 0-.8.1-1.1.2z"/></svg>
+            </a>
+          </div>
+          <p className="text-xs text-cream/60">© treats by g</p>
         </div>
       </div>
-      <p className="text-center text-xs pb-6">© {new Date().getFullYear()} treats by g · New York</p>
     </footer>
   );
 }
