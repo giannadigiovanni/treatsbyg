@@ -18,6 +18,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as ShopRouteImport } from './routes/shop'
 import { Route as SuccessRouteImport } from './routes/success'
+import { Route as ApiCakeInquiryRouteImport } from './routes/api/cake-inquiry'
 import { Route as ApiCheckoutRouteImport } from './routes/api/checkout'
 import { Route as ApiContactRouteImport } from './routes/api/contact'
 import { Route as ApiStripeWebhookRouteImport } from './routes/api/stripe-webhook'
@@ -69,6 +70,11 @@ const SuccessRoute = SuccessRouteImport.update({
   path: '/success',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiCakeInquiryRoute = ApiCakeInquiryRouteImport.update({
+  id: '/api/cake-inquiry',
+  path: '/api/cake-inquiry',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiCheckoutRoute = ApiCheckoutRouteImport.update({
   id: '/api/checkout',
   path: '/api/checkout',
@@ -105,6 +111,7 @@ export interface FileRoutesByFullPath {
   '/faq': typeof FaqRoute
   '/shop': typeof ShopRoute
   '/success': typeof SuccessRoute
+  '/api/cake-inquiry': typeof ApiCakeInquiryRoute
   '/api/checkout': typeof ApiCheckoutRoute
   '/api/contact': typeof ApiContactRoute
   '/api/stripe-webhook': typeof ApiStripeWebhookRoute
@@ -121,6 +128,7 @@ export interface FileRoutesByTo {
   '/faq': typeof FaqRoute
   '/shop': typeof ShopRoute
   '/success': typeof SuccessRoute
+  '/api/cake-inquiry': typeof ApiCakeInquiryRoute
   '/api/checkout': typeof ApiCheckoutRoute
   '/api/contact': typeof ApiContactRoute
   '/api/stripe-webhook': typeof ApiStripeWebhookRoute
@@ -138,6 +146,7 @@ export interface FileRoutesById {
   '/faq': typeof FaqRoute
   '/shop': typeof ShopRoute
   '/success': typeof SuccessRoute
+  '/api/cake-inquiry': typeof ApiCakeInquiryRoute
   '/api/checkout': typeof ApiCheckoutRoute
   '/api/contact': typeof ApiContactRoute
   '/api/stripe-webhook': typeof ApiStripeWebhookRoute
@@ -156,6 +165,7 @@ export interface FileRouteTypes {
     | '/faq'
     | '/shop'
     | '/success'
+    | '/api/cake-inquiry'
     | '/api/checkout'
     | '/api/contact'
     | '/api/stripe-webhook'
@@ -172,6 +182,7 @@ export interface FileRouteTypes {
     | '/faq'
     | '/shop'
     | '/success'
+    | '/api/cake-inquiry'
     | '/api/checkout'
     | '/api/contact'
     | '/api/stripe-webhook'
@@ -188,6 +199,7 @@ export interface FileRouteTypes {
     | '/faq'
     | '/shop'
     | '/success'
+    | '/api/cake-inquiry'
     | '/api/checkout'
     | '/api/contact'
     | '/api/stripe-webhook'
@@ -205,6 +217,7 @@ export interface RootRouteChildren {
   FaqRoute: typeof FaqRoute
   ShopRoute: typeof ShopRoute
   SuccessRoute: typeof SuccessRoute
+  ApiCakeInquiryRoute: typeof ApiCakeInquiryRoute
   ApiCheckoutRoute: typeof ApiCheckoutRoute
   ApiContactRoute: typeof ApiContactRoute
   ApiStripeWebhookRoute: typeof ApiStripeWebhookRoute
@@ -277,6 +290,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SuccessRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/cake-inquiry': {
+      id: '/api/cake-inquiry'
+      path: '/api/cake-inquiry'
+      fullPath: '/api/cake-inquiry'
+      preLoaderRoute: typeof ApiCakeInquiryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/checkout': {
       id: '/api/checkout'
       path: '/api/checkout'
@@ -325,6 +345,7 @@ const rootRouteChildren: RootRouteChildren = {
   FaqRoute: FaqRoute,
   ShopRoute: ShopRoute,
   SuccessRoute: SuccessRoute,
+  ApiCakeInquiryRoute: ApiCakeInquiryRoute,
   ApiCheckoutRoute: ApiCheckoutRoute,
   ApiContactRoute: ApiContactRoute,
   ApiStripeWebhookRoute: ApiStripeWebhookRoute,
