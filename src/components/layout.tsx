@@ -1,0 +1,88 @@
+import { Link } from "@tanstack/react-router";
+import { useState } from "react";
+import { useCart } from "@/lib/cart";
+import { STORE } from "@/lib/store-config";
+
+export function Header() {
+  const { count } = useCart();
+  const [open, setOpen] = useState(false);
+  const links = [
+    { to: "/shop", label: "Treats" },
+    { to: "/cakes", label: "Cakes" },
+    { to: "/about", label: "About" },
+    { to: "/faq", label: "FAQ" },
+    { to: "/contact", label: "Contact" },
+  ] as const;
+  return (
+    <header className="sticky top-0 z-40 bg-cream/95 backdrop-blur border-b border-sand">
+      <div className="bg-ink text-amber-100 text-center text-xs sm:text-sm py-2 px-3 italic serif">
+        5% off 4 · 10% off 6 · 15% off 12 cookies — applied automatically
+      </div>
+      <div className="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
+        <Link to="/" className="serif text-2xl sm:text-3xl tracking-wide lowercase">treats by g</Link>
+        <nav className="hidden md:flex gap-6 text-sm uppercase tracking-widest">
+          {links.map((l) => <Link key={l.to} to={l.to} className="hover:text-dusty-dark">{l.label}</Link>)}
+        </nav>
+        <div className="flex items-center gap-3">
+          <Link to="/cart" className="bg-dusty text-white px-4 py-2 rounded-full text-sm hover:bg-dusty-dark">
+            Cart{count ? ` (${count})` : ""}
+          </Link>
+          <button className="md:hidden text-2xl" aria-label="Menu" onClick={() => setOpen(!open)}>☰</button>
+        </div>
+      </div>
+      {open && (
+        <nav className="md:hidden flex flex-col px-4 pb-4 gap-2 uppercase tracking-widest text-sm">
+          {links.map((l) => <Link key={l.to} to={l.to} onClick={() => setOpen(false)}>{l.label}</Link>)}
+        </nav>
+      )}
+    </header>
+  );
+}
+
+export function Footer() {
+  const [email, setEmail] = useState("");
+  const [msg, setMsg] = useState("");
+  async function subscribe(e: React.FormEvent) {
+    e.preventDefault();
+    try {
+      const r = await fetch("/api/subscribe", {
+        method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify({ email }),
+      });
+      const d = await r.json().catch(() => ({}));
+      setMsg(r.ok ? "You're in! Watch your inbox for 10% off your first order." : (d.error ?? "Something went wrong."));
+      if (r.ok) setEmail("");
+    } catch { setMsg("Something went wrong. Try again?"); }
+  }
+  return (
+    <footer className="border-t border-sand mt-16">
+      <div className="max-w-6xl mx-auto px-4 py-10 grid gap-8 md:grid-cols-3">
+        <div>
+          <p className="serif text-2xl lowercase">treats by g</p>
+          <p className="text-sm mt-2">Small-batch cookies made in NYC.<br />{STORE.tagline}.</p>
+          <p className="text-sm mt-3">
+            <a className="underline" href="https://instagram.com/gettreatsbyg" target="_blank" rel="noreferrer">Instagram</a>
+            {" · "}
+            <a className="underline" href="https://tiktok.com/@gettreatsbyg" target="_blank" rel="noreferrer">TikTok</a>
+            {" · @gettreatsbyg"}
+          </p>
+        </div>
+        <div className="text-sm flex flex-col gap-2">
+          <Link to="/shop">Treats</Link><Link to="/cakes">Cakes</Link>
+          <Link to="/about">About</Link><Link to="/faq">FAQ</Link><Link to="/contact">Contact</Link>
+          <a href={`mailto:${STORE.email}`}>{STORE.email}</a>
+        </div>
+        <div>
+          <p className="serif text-xl">Join G's Crew!</p>
+          <p className="text-sm mt-1">Receive updates and offers… plus enjoy 10% off your first order.</p>
+          <form onSubmit={subscribe} className="flex gap-2 mt-3">
+            <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email address" aria-label="Email address" />
+            <button className="bg-dusty text-white px-4 rounded-lg hover:bg-dusty-dark shrink-0">Subscribe</button>
+          </form>
+          {msg && <p className="text-sm mt-2">{msg}</p>}
+        </div>
+      </div>
+      <p className="text-center text-xs pb-6">© {new Date().getFullYear()} treats by g · New York</p>
+    </footer>
+  );
+}

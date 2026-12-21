@@ -1,0 +1,27 @@
+@import "tailwindcss" source(none);
+@source "../src";
+
+@theme {
+  --color-cream: #faf6ef;
+  --color-ink: #2b2118;
+  --color-dusty: #7d9bb3;
+  --color-dusty-dark: #5b7d99;
+  --color-sand: #efe6d8;
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: ui-sans-system, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+h1, h2, h3, .serif { font-family: var(--font-serif); }
+input, select, textarea {
+  background: #fff;
+  border: 1px solid #d8cfc0;
+  border-radius: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  width: 100%;
+}
+label { font-size: 0.85rem; font-weight: 600; display: block; margin-bottom: 0.25rem; }
