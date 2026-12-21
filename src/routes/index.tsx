@@ -15,10 +15,10 @@ function Home() {
           from <span className="text-dusty-dark italic">&lsquo;naughty&rsquo;</span> classics to <span className="text-dusty-dark italic">&lsquo;nice&rsquo;</span> treats made without gluten, dairy, eggs, or refined sugar
         </p>
       </section>
-      <section className="max-w-6xl mx-auto px-4 pb-8">
+      <section className="max-w-7xl mx-auto px-4 pb-8">
         <h2 className="text-3xl text-center lowercase">the lineup</h2>
         <p className="text-center text-sm mt-2">Nice = gluten-free + vegan · Naughty = the classics</p>
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-8">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mt-8">
           {featured.map((p) => <ProductCard key={p.id} product={p} />)}
         </div>
         <div className="text-center mt-10">
