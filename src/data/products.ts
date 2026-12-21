@@ -16,7 +16,7 @@ export const PRODUCTS: Product[] = [
     "category": "naughty",
     "priceCents": 9000,
     "sku": null,
-    "image": "/images/cookie-making-class.jpg",
+    "image": "/Product%20images/cookie-making-class.jpg",
     "status": "unlisted",
     "visible": false,
     "bundleEligible": false
@@ -28,7 +28,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 1200,
     "sku": null,
-    "image": "/images/3-032-limited-edition-dot-cake.jpg",
+    "image": "/Product%20images/3-032-limited-edition-dot-cake.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": false
@@ -40,7 +40,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 600,
     "sku": null,
-    "image": "/images/3-210-banana-chocolate-chip.jpg",
+    "image": "/Product%20images/3-210-banana-chocolate-chip.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -52,7 +52,7 @@ export const PRODUCTS: Product[] = [
     "category": "naughty",
     "priceCents": 1500,
     "sku": null,
-    "image": "/images/lactation-cookies.jpg",
+    "image": "/Product%20images/lactation-cookies.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": false
@@ -64,7 +64,7 @@ export const PRODUCTS: Product[] = [
     "category": "naughty",
     "priceCents": 0,
     "sku": null,
-    "image": "/images/3-000-mini-cake.jpg",
+    "image": "/Product%20images/3-000-mini-cake.jpg",
     "status": "unlisted",
     "visible": false,
     "bundleEligible": false
@@ -76,7 +76,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 600,
     "sku": null,
-    "image": "/images/3-011-almond-butter-chocolate-chip.jpg",
+    "image": "/Product%20images/3-011-almond-butter-chocolate-chip.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -88,7 +88,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 3000,
     "sku": null,
-    "image": "/images/3-030-sugar-cookie-bar.jpg",
+    "image": "/Product%20images/3-030-sugar-cookie-bar.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": false
@@ -100,7 +100,7 @@ export const PRODUCTS: Product[] = [
     "category": "naughty",
     "priceCents": 500,
     "sku": null,
-    "image": "/images/0-241-pumpkin-caramel.jpg",
+    "image": "/Product%20images/0-241-pumpkin-caramel.jpg",
     "status": "unlisted",
     "visible": false,
     "bundleEligible": true
@@ -112,7 +112,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 600,
     "sku": null,
-    "image": "/images/1-320-maple-gingerbread.jpg",
+    "image": "/Product%20images/1-320-maple-gingerbread.jpg",
     "status": "unlisted",
     "visible": false,
     "bundleEligible": true
@@ -124,7 +124,7 @@ export const PRODUCTS: Product[] = [
     "category": "merch",
     "priceCents": 4000,
     "sku": null,
-    "image": "/images/treats-by-g-hat.jpg",
+    "image": "/Product%20images/treats-by-g-hat.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": false
@@ -172,7 +172,7 @@ export const PRODUCTS: Product[] = [
     "category": "naughty",
     "priceCents": 500,
     "sku": null,
-    "image": "/images/banana-tolberone.jpg",
+    "image": "/Product%20images/banana-tolberone.jpg",
     "status": "unlisted",
     "visible": false,
     "bundleEligible": true
@@ -184,7 +184,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 600,
     "sku": null,
-    "image": "/images/gf-vegan-chocolate-cinnamon.jpg",
+    "image": "/Product%20images/gf-vegan-chocolate-cinnamon.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -196,7 +196,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 600,
     "sku": null,
-    "image": "/images/gf-vegan-chocolate-chip.jpg",
+    "image": "/Product%20images/gf-vegan-chocolate-chip.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -208,7 +208,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 600,
     "sku": null,
-    "image": "/images/gf-vegan-snickerdoodle.jpg",
+    "image": "/Product%20images/gf-vegan-snickerdoodle.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -220,7 +220,7 @@ export const PRODUCTS: Product[] = [
     "category": "naughty",
     "priceCents": 500,
     "sku": null,
-    "image": "/images/cookies-and-cream.jpg",
+    "image": "/Product%20images/cookies-and-cream.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -232,7 +232,7 @@ export const PRODUCTS: Product[] = [
     "category": "naughty",
     "priceCents": 500,
     "sku": null,
-    "image": "/images/sugar.jpg",
+    "image": "/Product%20images/sugar.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -244,7 +244,7 @@ export const PRODUCTS: Product[] = [
     "category": "naughty",
     "priceCents": 500,
     "sku": null,
-    "image": "/images/funfetti.jpg",
+    "image": "/Product%20images/funfetti.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -256,7 +256,7 @@ export const PRODUCTS: Product[] = [
     "category": "naughty",
     "priceCents": 500,
     "sku": null,
-    "image": "/images/strawberry-cookie.jpg",
+    "image": "/Product%20images/strawberry-cookie.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -268,7 +268,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 600,
     "sku": "SQ5681467",
-    "image": "/images/june-drop-nice.jpg",
+    "image": "/Product%20images/june-drop-nice.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -280,7 +280,7 @@ export const PRODUCTS: Product[] = [
     "category": "naughty",
     "priceCents": 500,
     "sku": "SQ4984812",
-    "image": "/images/brown-butter-chocolate-chip.jpg",
+    "image": "/Product%20images/brown-butter-chocolate-chip.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -292,7 +292,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 600,
     "sku": "SQ9348263",
-    "image": "/images/honey-sesame.jpg",
+    "image": "/Product%20images/honey-sesame.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
@@ -304,7 +304,7 @@ export const PRODUCTS: Product[] = [
     "category": "nice",
     "priceCents": 600,
     "sku": "SQ9363975",
-    "image": "/images/gf-vegan-vanilla-cookie-1.jpg",
+    "image": "/Product%20images/gf-vegan-vanilla-cookie-1.jpg",
     "status": "active",
     "visible": true,
     "bundleEligible": true
