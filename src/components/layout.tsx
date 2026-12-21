@@ -26,7 +26,7 @@ export function Header() {
         <div className="flex items-center gap-3">
           <Link to="/shop" className="bg-dusty text-white px-6 py-3 rounded uppercase tracking-widest text-sm hover:bg-dusty-dark">Order</Link>
           <Link to="/cart" aria-label="Cart" className="relative text-2xl leading-none">
-            🛍{count ? <span className="absolute -top-2 -right-3 bg-dusty-dark text-white text-xs rounded-full px-1.5 py-0.5">{count}</span> : null}
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>{count ? <span className="absolute -top-2 -right-3 bg-dusty-dark text-white text-xs rounded-full px-1.5 py-0.5">{count}</span> : null}
           </Link>
           <button className="md:hidden text-2xl" aria-label="Menu" onClick={() => setOpen(!open)}>☰</button>
         </div>
