@@ -10,22 +10,23 @@ export function Header() {
     { to: "/shop", label: "Treats" },
     { to: "/cakes", label: "Cakes" },
     { to: "/about", label: "About" },
-    { to: "/faq", label: "FAQ" },
     { to: "/contact", label: "Contact" },
+    { to: "/faq", label: "FAQ" },
   ] as const;
   return (
     <header className="sticky top-0 z-40 bg-cream/95 backdrop-blur border-b border-sand">
       <div className="bg-ink text-amber-100 text-center text-xs sm:text-sm py-2 px-3 italic serif">
-        5% off 4 · 10% off 6 · 15% off 12 cookies — applied automatically
+        5% off 4, 10% off 6, 15% off 12
       </div>
       <div className="max-w-6xl mx-auto flex items-center justify-between px-4 py-3">
-        <Link to="/" className="serif text-2xl sm:text-3xl tracking-wide lowercase">treats by g</Link>
-        <nav className="hidden md:flex gap-6 text-sm uppercase tracking-widest">
+        <Link to="/" aria-label="treats by g home"><img src="/images/logo.png" alt="treats by g" className="h-20 w-20 sm:h-24 sm:w-24 object-contain" /></Link>
+        <nav className="hidden md:flex gap-8 text-base serif">
           {links.map((l) => <Link key={l.to} to={l.to} className="hover:text-dusty-dark">{l.label}</Link>)}
         </nav>
         <div className="flex items-center gap-3">
-          <Link to="/cart" className="bg-dusty text-white px-4 py-2 rounded-full text-sm hover:bg-dusty-dark">
-            Cart{count ? ` (${count})` : ""}
+          <Link to="/shop" className="bg-dusty text-white px-6 py-3 rounded uppercase tracking-widest text-sm hover:bg-dusty-dark">Order</Link>
+          <Link to="/cart" aria-label="Cart" className="relative text-2xl leading-none">
+            🛍{count ? <span className="absolute -top-2 -right-3 bg-dusty-dark text-white text-xs rounded-full px-1.5 py-0.5">{count}</span> : null}
           </Link>
           <button className="md:hidden text-2xl" aria-label="Menu" onClick={() => setOpen(!open)}>☰</button>
         </div>

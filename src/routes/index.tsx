@@ -10,15 +10,10 @@ function Home() {
   return (
     <div>
       <section className="max-w-4xl mx-auto px-4 py-16 sm:py-24 text-center">
-        <p className="uppercase tracking-[0.3em] text-dusty-dark text-sm">small-batch cookies · made in nyc</p>
-        <h1 className="text-5xl sm:text-7xl mt-4 lowercase">treats by g</h1>
-        <p className="serif italic text-2xl mt-4">{STORE.tagline}</p>
-        <p className="mt-4 text-sm sm:text-base">
-          Local delivery in Manhattan, Williamsburg &amp; DUMBO · pickup at {STORE.pickupAddress} · order 24 hours ahead
+        <h1 className="text-5xl sm:text-7xl leading-tight">Because <em>everyone</em> deserves something sweet</h1>
+        <p className="serif text-xl sm:text-2xl mt-8">
+          from <span className="text-dusty-dark italic">&lsquo;naughty&rsquo;</span> classics to <span className="text-dusty-dark italic">&lsquo;nice&rsquo;</span> treats made without gluten, dairy, eggs, or refined sugar
         </p>
-        <Link to="/shop" className="inline-block mt-8 bg-dusty text-white px-8 py-3 rounded-full uppercase tracking-widest text-sm hover:bg-dusty-dark">
-          Order now
-        </Link>
       </section>
       <section className="max-w-6xl mx-auto px-4 pb-8">
         <h2 className="text-3xl text-center lowercase">the lineup</h2>
