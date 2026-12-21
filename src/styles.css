@@ -7,8 +7,9 @@
   --color-dusty: #7d9bb3;
   --color-dusty-dark: #5b7d99;
   --color-sand: #efe6d8;
-  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
-  --font-sans: ui-sans-system, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Petrona", Georgia, serif;
+  --font-script: "La Belle Aurore", cursive;
+  --font-sans: "Petrona", Georgia, serif;
 }
 
 body {
@@ -25,3 +26,5 @@ input, select, textarea {
   width: 100%;
 }
 label { font-size: 0.85rem; font-weight: 600; display: block; margin-bottom: 0.25rem; }
+
+.script { font-family: var(--font-script); }
