@@ -8,7 +8,7 @@ export const STORE = {
   deliveryMinimumCents: 2500, // after discounts, before delivery fee; delivery only
   leadTimeDays: 1, // earliest fulfillment = tomorrow (24h lead)
   // Dates the store is closed (holidays etc.), YYYY-MM-DD. Add as needed.
-  blockedDates: [] as string[],
+  blockedDates: ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-01", "2027-01-02"] as string[], // holiday travel Dec 23-Jan 2
   // Delivery ZIPs: Manhattan 100xx/101xx/102xx, Williamsburg, DUMBO.
   deliveryZips: new Set([
     "11211", "11222", "11206", // Williamsburg / Greenpoint edge
