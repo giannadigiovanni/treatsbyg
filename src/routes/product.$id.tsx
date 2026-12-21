@@ -13,7 +13,7 @@ function ProductPage() {
   const [qty, setQty] = useState(1);
   const [added, setAdded] = useState(false);
   if (!product || !product.visible) {
-    return <div className="max-w-xl mx-auto px-4 py-24 text-center"><h1 className="text-4xl">Not found</h1><Link to="/shop" className="underline">Back to treats</Link></div>;
+    return <div className="max-w-xl mx-auto px-4 py-24 text-center"><h1 className="text-4xl sm:text-5xl">Not found</h1><Link to="/shop" className="underline">Back to treats</Link></div>;
   }
   return (
     <div className="max-w-5xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-10">

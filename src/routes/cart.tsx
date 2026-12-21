@@ -9,14 +9,14 @@ function CartPage() {
   if (!items.length || !priced) {
     return (
       <div className="max-w-xl mx-auto px-4 py-24 text-center">
-        <h1 className="text-4xl lowercase">your cart is empty</h1>
+        <h1 className="text-4xl sm:text-5xl lowercase">your cart is empty</h1>
         <Link to="/shop" className="inline-block mt-6 bg-dusty text-white px-8 py-3 rounded-full uppercase tracking-widest text-sm">Shop treats</Link>
       </div>
     );
   }
   return (
     <div className="max-w-3xl mx-auto px-4 py-12">
-      <h1 className="text-4xl lowercase">your cart</h1>
+      <h1 className="text-4xl sm:text-5xl lowercase">your cart</h1>
       <div className="mt-8 flex flex-col divide-y divide-sand">
         {priced.lines.map(({ product, qty, lineCents }) => (
           <div key={product.id} className="py-4 flex items-center gap-4">

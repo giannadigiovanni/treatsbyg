@@ -56,7 +56,7 @@ function Cakes() {
       </nav>
 
       <div className="max-w-xl mx-auto mt-10">
-        <h1 className="text-4xl text-center">Order your custom cake</h1>
+        <h1 className="text-4xl sm:text-5xl text-center">Order your custom cake</h1>
         <p className="serif text-center mt-6 leading-relaxed">
           Fill out the form below and we&rsquo;ll get back to you within 24 hours
           with a quote.

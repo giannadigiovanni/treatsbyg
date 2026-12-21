@@ -5,7 +5,7 @@ export const Route = createFileRoute("/about")({ component: About });
 function About() {
   return (
     <section className="max-w-3xl mx-auto px-4 py-16 text-center">
-      <h1 className="text-4xl sm:text-6xl uppercase tracking-wide">About Treats by G</h1>
+      <h1 className="text-4xl sm:text-5xl uppercase tracking-wide">About Treats by G</h1>
       <div className="serif text-xl sm:text-2xl leading-relaxed mt-12 space-y-10">
         <p>Treats by G began with my simple love for baking — and grew into something much more meaningful. After being diagnosed with food allergies of my own, I quickly realized that if I wanted a sweet treat, I&rsquo;d have to create it myself.</p>
         <p>My small kitchen experiments soon became a passion I was able to share with everyone, regardless of their dietary needs or limitations.</p>

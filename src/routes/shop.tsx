@@ -17,7 +17,7 @@ function Shop() {
   ];
   return (
     <div className="max-w-6xl mx-auto px-4 py-12">
-      <h1 className="text-5xl text-center lowercase">treats</h1>
+      <h1 className="text-4xl sm:text-5xl text-center lowercase">treats</h1>
       <div className="flex flex-wrap justify-center gap-2 mt-8">
         {tabs.map((t) => (
           <button key={t.id} onClick={() => setTab(t.id)}

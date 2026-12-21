@@ -17,7 +17,7 @@ function CheckoutPage() {
 
   const zipOk = useMemo(() => fulfillment === "pickup" || !form.zip || isDeliveryZip(form.zip), [fulfillment, form.zip]);
   if (!items.length || !priced) {
-    return <div className="max-w-xl mx-auto px-4 py-24 text-center"><h1 className="text-4xl lowercase">your cart is empty</h1><Link to="/shop" className="underline">Shop treats</Link></div>;
+    return <div className="max-w-xl mx-auto px-4 py-24 text-center"><h1 className="text-4xl sm:text-5xl lowercase">your cart is empty</h1><Link to="/shop" className="underline">Shop treats</Link></div>;
   }
   const deliveryFee = fulfillment === "delivery" ? STORE.deliveryFeeCents : 0;
   const belowMin = fulfillment === "delivery" && priced.totalAfterDiscountsCents < STORE.deliveryMinimumCents;
@@ -44,7 +44,7 @@ function CheckoutPage() {
 
   return (
     <div className="max-w-3xl mx-auto px-4 py-12">
-      <h1 className="text-4xl lowercase">checkout</h1>
+      <h1 className="text-4xl sm:text-5xl lowercase">checkout</h1>
       <form onSubmit={submit} className="mt-8 flex flex-col gap-5">
         <div className="grid grid-cols-2 gap-3">
           {(["delivery", "pickup"] as const).map((f) => (

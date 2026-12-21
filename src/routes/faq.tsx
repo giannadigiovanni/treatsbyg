@@ -16,7 +16,7 @@ const faqs: [string, string][] = [
 function Faq() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-16">
-      <h1 className="text-5xl text-center lowercase">faq</h1>
+      <h1 className="text-4xl sm:text-5xl text-center lowercase">faq</h1>
       <div className="mt-10 flex flex-col divide-y divide-sand">
         {faqs.map(([q, a]) => (
           <div key={q} className="py-5">
