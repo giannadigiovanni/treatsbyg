@@ -20,7 +20,7 @@ function CartPage() {
       <div className="mt-8 flex flex-col divide-y divide-sand">
         {priced.lines.map(({ product, qty, lineCents }) => (
           <div key={product.id} className="py-4 flex items-center gap-4">
-            {product.image && <img src={product.image} alt={product.name} className="w-16 h-16 rounded-lg object-cover" />}
+            {product.image && <img src={product.image} alt={product.name} className="w-16 h-16 rounded-lg object-contain" />}
             <div className="grow">
               <p className="serif text-lg lowercase">{product.name}</p>
               <p className="text-sm">{fmt(product.priceCents)} each</p>

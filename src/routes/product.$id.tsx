@@ -17,7 +17,10 @@ function ProductPage() {
   }
   return (
     <div className="max-w-5xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-10">
-      {product.image && <img src={product.image} alt={product.name} className="w-full rounded-2xl object-cover aspect-square" />}
+      <div>
+        {product.image && <img src={product.image} alt={product.name} className="w-full rounded-2xl object-contain aspect-square bg-white/60 border border-sand p-4" />}
+        {product.hoverImage && <img src={product.hoverImage} alt={`${product.name} treat code`} className="w-full rounded-2xl object-cover aspect-square mt-4 border border-sand" />}
+      </div>
       <div>
         <p className="uppercase tracking-widest text-dusty-dark text-sm">
           {product.category === "nice" ? "Nice · gluten-free + vegan" : product.category === "naughty" ? "Naughty" : "Merch"}

@@ -6,11 +6,15 @@ import { useCart } from "@/lib/cart";
 export function ProductCard({ product }: { product: Product }) {
   const { add } = useCart();
   return (
-    <div className="bg-white/60 rounded-2xl overflow-hidden border border-sand flex flex-col">
-      <Link to="/product/$id" params={{ id: product.id }}>
+    <div className="group bg-white/60 rounded-2xl overflow-hidden border border-sand flex flex-col">
+      <Link to="/product/$id" params={{ id: product.id }} className="relative block">
         {product.image
-          ? <img src={product.image} alt={product.name} className="w-full aspect-square object-cover" loading="lazy" />
+          ? <img src={product.image} alt={product.name} className="w-full aspect-square object-contain p-3" loading="lazy" />
           : <div className="w-full aspect-square bg-sand" />}
+        {product.hoverImage && (
+          <img src={product.hoverImage} alt="" aria-hidden="true" loading="lazy"
+            className="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300 [@media(hover:hover)]:group-hover:opacity-100" />
+        )}
       </Link>
       <div className="p-4 flex flex-col gap-1 grow">
         <Link to="/product/$id" params={{ id: product.id }} className="serif text-lg leading-tight lowercase">{product.name}</Link>
