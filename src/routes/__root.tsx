@@ -21,6 +21,13 @@ export const Route = createRootRoute({
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,300;0,400;0,500;0,600;1,400&family=La+Belle+Aurore&display=swap" },
     ],
+    scripts: [
+      {
+        type: "module",
+        src: "https://static.cloudflareinsights.com/beacon.min.js",
+        "data-cf-beacon": '{"token": "4a65cb6b5b7f4d468436a064da5d5793"}',
+      },
+    ],
   }),
   shellComponent: RootShell,
   component: RootComponent,
